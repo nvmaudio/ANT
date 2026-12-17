@@ -45,7 +45,7 @@
 
 ## 🔹 Version V4.2 👉 https://v42.ant39.com/
 - 📦 **Bản mới nhất:**  
-  👉 [Download ANT V4.2.0 RB05](https://github.com/nvmaudio/ANT/releases/download/ANT_V4.2/ANT_V4.2.0_RB05.zip)
+  👉 [Download ANT V4.2.0 RB07](https://github.com/nvmaudio/ANT/releases/download/ANT_V4.2/ANT_V4.2.0_RB07.mva)
 
 - 🗂 **Các bản cũ:**  
   👉 [Xem tại đây](https://github.com/nvmaudio/ANT/releases/tag/ANT_V4.2)
